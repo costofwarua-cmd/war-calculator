@@ -1,8 +1,8 @@
 {
- "date": "03.12.2026",
- "USD": 45.2138,
- "EUR": 49.1148,
+ "date": "04.12.2026",
+ "USD": 45.3078,
+ "EUR": 49.0608,
  "source": "National Bank of Ukraine",
  "url": "https://bank.gov.ua/en/markets/exchangerates",
- "fetched_at": "2026-12-03T09:19:21+00:00"
+ "fetched_at": "2026-12-03T15:57:36+00:00"
 }
