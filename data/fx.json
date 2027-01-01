@@ -1,8 +1,8 @@
 {
- "date": "01.01.2027",
- "USD": 45.363,
- "EUR": 48.0397,
+ "date": "04.01.2027",
+ "USD": 45.1834,
+ "EUR": 47.8266,
  "source": "National Bank of Ukraine",
  "url": "https://bank.gov.ua/en/markets/exchangerates",
- "fetched_at": "2026-12-31T20:37:26+00:00"
+ "fetched_at": "2027-01-01T15:57:48+00:00"
 }
